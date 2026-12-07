@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matematika O'yini — Hisoblamoq</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Boshlang'ich ekran -->
+    <section id="start-screen" class="screen active">
+      <div class="card start-card">
+        <div class="logo">🧮</div>
+        <h1>Hisoblamoq</h1>
+        <p class="subtitle">Matematik amallar bo'yicha qiziqarli o'yin</p>
+
+        <div class="difficulty">
+          <p class="label">Qiyinchilik darajasini tanlang:</p>
+          <div class="diff-buttons">
+            <button class="diff-btn" data-diff="easy">
+              <span>🌱</span><b>Oson</b><small>1–10, + va −</small>
+            </button>
+            <button class="diff-btn active" data-diff="medium">
+              <span>🚀</span><b>O'rta</b><small>1–20, + − ×</small>
+            </button>
+            <button class="diff-btn" data-diff="hard">
+              <span>🔥</span><b>Qiyin</b><small>1–50, barcha amallar</small>
+            </button>
+          </div>
+        </div>
+
+        <button id="start-btn" class="primary-btn">O'yinni boshlash</button>
+
+        <div class="instructions">
+          <p>⏱ Har bir savolga <b>10 soniya</b> vaqt beriladi</p>
+          <p>❤️ 3 ta xato — o'yin tugaydi</p>
+          <p>⚡ To'g'ri javoblar ketma-ket kelsa, qo'shimcha ball</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- O'yin ekrani -->
+    <section id="game-screen" class="screen">
+      <div class="card game-card">
+        <div class="top-bar">
+          <div class="stat"><span class="stat-label">Ball</span><span id="score" class="stat-value">0</span></div>
+          <div class="stat"><span class="stat-label">Savol</span><span id="question-number" class="stat-value">1</span></div>
+          <div class="stat"><span class="stat-label">Kombo</span><span id="combo" class="stat-value">0×</span></div>
+          <div class="stat"><span class="stat-label">Jon</span><span id="lives" class="stat-value">❤️❤️❤️</span></div>
+        </div>
+
+        <div class="timer-wrap">
+          <div id="timer-bar" class="timer-bar"></div>
+        </div>
+        <p id="timer-text" class="timer-text">10 s</p>
+
+        <div id="question-box" class="question-box">
+          <span id="num1" class="num">5</span>
+          <span id="operator" class="operator">+</span>
+          <span id="num2" class="num">3</span>
+          <span class="equals">=</span>
+          <span class="answer-slot">?</span>
+        </div>
+
+        <p id="feedback" class="feedback">&nbsp;</p>
+
+        <div id="answers" class="answers"></div>
+      </div>
+    </section>
+
+    <!-- O'yin tugash ekrani -->
+    <section id="end-screen" class="screen">
+      <div class="card end-card">
+        <div id="end-icon" class="logo">🏆</div>
+        <h1 id="end-title">Ajoyib!</h1>
+        <p id="end-message" class="subtitle">Yaxshi ishladingiz</p>
+
+        <div class="results">
+          <div class="result-item"><span>Yig'gan ballingiz</span><b id="final-score">0</b></div>
+          <div class="result-item"><span>Javob bergan savollar</span><b id="final-questions">0</b></div>
+          <div class="result-item"><span>To'g'ri javoblar</span><b id="final-correct">0</b></div>
+          <div class="result-item"><span>Eng yaxshi kombo</span><b id="final-combo">0×</b></div>
+        </div>
+
+        <div class="end-actions">
+          <button id="again-btn" class="primary-btn">Qayta o'ynash</button>
+          <button id="menu-btn" class="secondary-btn">Menyu</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
